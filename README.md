@@ -1,39 +1,34 @@
-# 💡 Daily Dev Tips
+# ✨ Quote of the Day
 
-> One small, practical developer tip every day, published automatically by GitHub Actions.
+> A new random quote every day, picked automatically by GitHub Actions.
 
-## 🌿 Today's tip · Day 1
+## 💬 Today · Day 1
 
-### Jump back to your previous branch
+> ### Clean code always looks like it was written by someone who cares.
+>
+> — **Michael Feathers**
 
-`Git` · 12 December 2026
-
-Just like `cd -` in the shell, `git switch -` takes you back to the branch you were on before. Great for bouncing between a feature branch and `main`.
-
-```bash
-git switch -
-```
+<sub>Saturday, 12 December 2026</sub>
 
 ## 📊 Stats
 
-| 📚 Tips published | 🔥 Current streak | 🗂️ Topics |
-| :---: | :---: | :---: |
-| **1** | **1 day** | **1** |
+| 📜 Quotes published | 🔥 Current streak | ✍️ Authors so far | 📚 Quotes in the collection |
+| :---: | :---: | :---: | :---: |
+| **1** | **1 day** | **1** | **60** |
 
-🌿 Git **1**
+## 🗓️ Recent quotes
 
-## 🗓️ Recent tips
-
-| Day | Date | Topic | Tip |
+| Day | Date | Quote | Author |
 | :---: | --- | --- | --- |
-| 1 | 12 Dec 2026 | 🌿 Git | [Jump back to your previous branch](tips/2026/2026-12-12.md) |
+| 1 | 12 Dec 2026 | [Clean code always looks like it was written by someone who cares.](quotes/2026/2026-12-12.md) | Michael Feathers |
 
-Browse every tip in the [`tips/`](tips) folder.
+Browse every quote in the [`quotes/`](quotes) folder.
 
 ## ⚙️ How it works
 
 Every day at 17:47 IST, [a GitHub Actions workflow](.github/workflows/daily-commit.yml)
-runs [`scripts/daily_tip.py`](scripts/daily_tip.py). It picks the next tip from
-[`data/tips.json`](data/tips.json), saves it under `tips/`, rebuilds this README and commits.
+runs [`scripts/daily_quote.py`](scripts/daily_quote.py). It picks a random quote from
+[`data/quotes.json`](data/quotes.json) that hasn't appeared yet, saves it under `quotes/`,
+rebuilds this README and commits.
 
-Want more tips? Add them to `data/tips.json`. When the list runs out it starts again from the top.
+Want more quotes? Add them to `data/quotes.json`.

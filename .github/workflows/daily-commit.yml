@@ -1,4 +1,4 @@
-name: Daily Dev Tip
+name: Daily Quote
 
 on:
   schedule:
@@ -10,11 +10,11 @@ permissions:
   contents: write
 
 concurrency:
-  group: daily-tip
+  group: daily-quote
   cancel-in-progress: false
 
 jobs:
-  daily-tip:
+  daily-quote:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -25,17 +25,17 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Publish today's tip
-        id: tip
-        run: python scripts/daily_tip.py
+      - name: Publish today's quote
+        id: quote
+        run: python scripts/daily_quote.py
 
       - name: Commit and push
         env:
-          COMMIT_MESSAGE: ${{ steps.tip.outputs.message }}
+          COMMIT_MESSAGE: ${{ steps.quote.outputs.message }}
         run: |
           git config user.name "sandra07alex"
           git config user.email "sandra5617alex@gmail.com"
-          git add tips README.md
+          git add quotes README.md
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
