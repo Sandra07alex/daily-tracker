@@ -1,4 +1,4 @@
-name: Daily Commit
+name: Daily Dev Tip
 
 on:
   schedule:
@@ -9,33 +9,37 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: daily-tip
+  cancel-in-progress: false
+
 jobs:
-  daily-commit:
+  daily-tip:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Update daily log
-        run: |
-          DATE_UTC=$(date -u '+%Y-%m-%d')
-          TIMESTAMP_UTC=$(date -u '+%Y-%m-%d %H:%M:%S UTC')
-          if grep -q "^${DATE_UTC}" log.txt && [ "${GITHUB_EVENT_NAME}" = "schedule" ]; then
-            echo "Already logged for ${DATE_UTC}; skipping duplicate scheduled commit."
-            exit 0
-          fi
-          echo "${TIMESTAMP_UTC}" >> log.txt
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Publish today's tip
+        id: tip
+        run: python scripts/daily_tip.py
 
       - name: Commit and push
+        env:
+          COMMIT_MESSAGE: ${{ steps.tip.outputs.message }}
         run: |
           git config user.name "sandra07alex"
           git config user.email "sandra5617alex@gmail.com"
-          git add log.txt
+          git add tips README.md
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
           fi
-          DATE_UTC=$(date -u '+%Y-%m-%d')
-          git commit -m "chore: daily log ${DATE_UTC}"
+          git commit -m "$COMMIT_MESSAGE"
           git pull --rebase origin main
           git push
