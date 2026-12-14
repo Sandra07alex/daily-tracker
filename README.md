@@ -2,24 +2,25 @@
 
 > A new random quote every day, picked automatically by GitHub Actions.
 
-## 💬 Today · Day 1
+## 💬 Today · Day 2
 
-> ### Clean code always looks like it was written by someone who cares.
+> ### The best error message is the one that never shows up.
 >
-> — **Michael Feathers**
+> — **Thomas Fuchs**
 
-<sub>Saturday, 12 December 2026</sub>
+<sub>Monday, 14 December 2026</sub>
 
 ## 📊 Stats
 
 | 📜 Quotes published | 🔥 Current streak | ✍️ Authors so far | 📚 Quotes in the collection |
 | :---: | :---: | :---: | :---: |
-| **1** | **1 day** | **1** | **60** |
+| **2** | **1 day** | **2** | **60** |
 
 ## 🗓️ Recent quotes
 
 | Day | Date | Quote | Author |
 | :---: | --- | --- | --- |
+| 2 | 14 Dec 2026 | [The best error message is the one that never shows up.](quotes/2026/2026-12-14.md) | Thomas Fuchs |
 | 1 | 12 Dec 2026 | [Clean code always looks like it was written by someone who cares.](quotes/2026/2026-12-12.md) | Michael Feathers |
 
 Browse every quote in the [`quotes/`](quotes) folder.
