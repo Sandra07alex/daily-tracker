@@ -125,7 +125,7 @@ Browse every quote in the [`quotes/`](quotes) folder.
 
 ## ⚙️ How it works
 
-Every day (it tries 5 times a day, in case GitHub skips a run), [a GitHub Actions workflow](.github/workflows/daily-commit.yml)
+Every day (it tries every hour, in case GitHub skips a run), [a GitHub Actions workflow](.github/workflows/daily-commit.yml)
 runs [`scripts/daily_quote.py`](scripts/daily_quote.py). It picks a random quote from
 [`data/quotes.json`](data/quotes.json) that hasn't appeared yet, saves it under `quotes/`,
 rebuilds this README and commits.

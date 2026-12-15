@@ -2,12 +2,10 @@ name: Daily Quote
 
 on:
   schedule:
-    # GitHub can delay or drop scheduled runs, so try 5 times a day.
-    # Only the first successful run commits; later runs see today's
-    # quote already exists and do nothing.
-    # 00:43, 04:43, 08:43, 12:43, 16:43 UTC
-    # = 06:13, 10:13, 14:13, 18:13, 22:13 IST
-    - cron: '43 0,4,8,12,16 * * *'
+    # GitHub often drops scheduled runs for this repo, so try every hour
+    # (at :13 past the hour IST). Only the first successful run of the day
+    # commits; later runs see today's quote already exists and do nothing.
+    - cron: '43 * * * *'
   workflow_dispatch:
 
 permissions:
