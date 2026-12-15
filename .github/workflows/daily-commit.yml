@@ -2,8 +2,12 @@ name: Daily Quote
 
 on:
   schedule:
-    # Runs every day at 12:17 UTC (17:47 IST)
-    - cron: '17 12 * * *'
+    # GitHub can delay or drop scheduled runs, so try 5 times a day.
+    # Only the first successful run commits; later runs see today's
+    # quote already exists and do nothing.
+    # 00:43, 04:43, 08:43, 12:43, 16:43 UTC
+    # = 06:13, 10:13, 14:13, 18:13, 22:13 IST
+    - cron: '43 0,4,8,12,16 * * *'
   workflow_dispatch:
 
 permissions:
@@ -16,6 +20,9 @@ concurrency:
 jobs:
   daily-quote:
     runs-on: ubuntu-latest
+    env:
+      # Commit timestamps in IST so the commit date matches the quote date.
+      TZ: Asia/Kolkata
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
