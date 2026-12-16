@@ -2,24 +2,25 @@
 
 > A new random quote every day, picked automatically by GitHub Actions.
 
-## 💬 Today · Day 2
+## 💬 Today · Day 3
 
-> ### The best error message is the one that never shows up.
+> ### The best way to predict the future is to invent it.
 >
-> — **Thomas Fuchs**
+> — **Alan Kay**
 
-<sub>Monday, 14 December 2026</sub>
+<sub>Wednesday, 16 December 2026</sub>
 
 ## 📊 Stats
 
 | 📜 Quotes published | 🔥 Current streak | ✍️ Authors so far | 📚 Quotes in the collection |
 | :---: | :---: | :---: | :---: |
-| **2** | **1 day** | **2** | **60** |
+| **3** | **1 day** | **3** | **60** |
 
 ## 🗓️ Recent quotes
 
 | Day | Date | Quote | Author |
 | :---: | --- | --- | --- |
+| 3 | 16 Dec 2026 | [The best way to predict the future is to invent it.](quotes/2026/2026-12-16.md) | Alan Kay |
 | 2 | 14 Dec 2026 | [The best error message is the one that never shows up.](quotes/2026/2026-12-14.md) | Thomas Fuchs |
 | 1 | 12 Dec 2026 | [Clean code always looks like it was written by someone who cares.](quotes/2026/2026-12-12.md) | Michael Feathers |
 
