@@ -2,24 +2,25 @@
 
 > A new random quote every day, picked automatically by GitHub Actions.
 
-## 💬 Today · Day 4
+## 💬 Today · Day 5
 
-> ### Excellence is a continuous process and not an accident.
+> ### It's easier to ask forgiveness than it is to get permission.
 >
-> — **A. P. J. Abdul Kalam**
+> — **Grace Hopper**
 
-<sub>Thursday, 17 December 2026</sub>
+<sub>Friday, 18 December 2026</sub>
 
 ## 📊 Stats
 
 | 📜 Quotes published | 🔥 Current streak | ✍️ Authors so far | 📚 Quotes in the collection |
 | :---: | :---: | :---: | :---: |
-| **4** | **2 days** | **4** | **60** |
+| **5** | **3 days** | **5** | **60** |
 
 ## 🗓️ Recent quotes
 
 | Day | Date | Quote | Author |
 | :---: | --- | --- | --- |
+| 5 | 18 Dec 2026 | [It's easier to ask forgiveness than it is to get permission.](quotes/2026/2026-12-18.md) | Grace Hopper |
 | 4 | 17 Dec 2026 | [Excellence is a continuous process and not an accident.](quotes/2026/2026-12-17.md) | A. P. J. Abdul Kalam |
 | 3 | 16 Dec 2026 | [The best way to predict the future is to invent it.](quotes/2026/2026-12-16.md) | Alan Kay |
 | 2 | 14 Dec 2026 | [The best error message is the one that never shows up.](quotes/2026/2026-12-14.md) | Thomas Fuchs |
