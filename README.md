@@ -2,24 +2,25 @@
 
 > A new random quote every day, picked automatically by GitHub Actions.
 
-## 💬 Today · Day 5
+## 💬 Today · Day 6
 
-> ### It's easier to ask forgiveness than it is to get permission.
+> ### A ship in harbor is safe, but that is not what ships are built for.
 >
-> — **Grace Hopper**
+> — **John A. Shedd**
 
-<sub>Friday, 18 December 2026</sub>
+<sub>Saturday, 19 December 2026</sub>
 
 ## 📊 Stats
 
 | 📜 Quotes published | 🔥 Current streak | ✍️ Authors so far | 📚 Quotes in the collection |
 | :---: | :---: | :---: | :---: |
-| **5** | **3 days** | **5** | **60** |
+| **6** | **4 days** | **6** | **60** |
 
 ## 🗓️ Recent quotes
 
 | Day | Date | Quote | Author |
 | :---: | --- | --- | --- |
+| 6 | 19 Dec 2026 | [A ship in harbor is safe, but that is not what ships are built for.](quotes/2026/2026-12-19.md) | John A. Shedd |
 | 5 | 18 Dec 2026 | [It's easier to ask forgiveness than it is to get permission.](quotes/2026/2026-12-18.md) | Grace Hopper |
 | 4 | 17 Dec 2026 | [Excellence is a continuous process and not an accident.](quotes/2026/2026-12-17.md) | A. P. J. Abdul Kalam |
 | 3 | 16 Dec 2026 | [The best way to predict the future is to invent it.](quotes/2026/2026-12-16.md) | Alan Kay |
