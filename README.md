@@ -2,24 +2,25 @@
 
 > A new random quote every day, picked automatically by GitHub Actions.
 
-## 💬 Today · Day 6
+## 💬 Today · Day 7
 
-> ### A ship in harbor is safe, but that is not what ships are built for.
+> ### Hard work beats talent when talent doesn't work hard.
 >
-> — **John A. Shedd**
+> — **Tim Notke**
 
-<sub>Saturday, 19 December 2026</sub>
+<sub>Sunday, 20 December 2026</sub>
 
 ## 📊 Stats
 
 | 📜 Quotes published | 🔥 Current streak | ✍️ Authors so far | 📚 Quotes in the collection |
 | :---: | :---: | :---: | :---: |
-| **6** | **4 days** | **6** | **60** |
+| **7** | **5 days** | **7** | **60** |
 
 ## 🗓️ Recent quotes
 
 | Day | Date | Quote | Author |
 | :---: | --- | --- | --- |
+| 7 | 20 Dec 2026 | [Hard work beats talent when talent doesn't work hard.](quotes/2026/2026-12-20.md) | Tim Notke |
 | 6 | 19 Dec 2026 | [A ship in harbor is safe, but that is not what ships are built for.](quotes/2026/2026-12-19.md) | John A. Shedd |
 | 5 | 18 Dec 2026 | [It's easier to ask forgiveness than it is to get permission.](quotes/2026/2026-12-18.md) | Grace Hopper |
 | 4 | 17 Dec 2026 | [Excellence is a continuous process and not an accident.](quotes/2026/2026-12-17.md) | A. P. J. Abdul Kalam |
